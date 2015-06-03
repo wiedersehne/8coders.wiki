@@ -12,9 +12,12 @@ Welcome to the 8coders wiki!
 
 -  [Web应用维护要求][task3#5]
 
+-  [各种页面特殊效果及其数量][task3#10]
+
 
 
 [task2]: https://github.com/wiedersehne/8coders/wiki/Web%E9%A1%B9%E7%9B%AE%E5%BB%BA%E8%AE%AE%E4%B9%A6
 [task3#1]: https://github.com/wiedersehne/8coders/wiki/Task3%23Web%E5%BA%94%E7%94%A8%E5%8A%9F%E8%83%BD
 [task3#5]:https://github.com/wiedersehne/8coders/wiki/%E5%BA%94%E7%94%A8%E7%BB%B4%E6%8A%A4%E7%9A%84%E8%A6%81%E6%B1%82
 [task3#3]:https://github.com/wiedersehne/8coders/wiki/Task3%23%E4%B8%BB%E9%A1%B5%E9%9D%A2%E5%8F%8A%E6%AC%A1%E9%A1%B5%E9%9D%A2%E6%95%B0%E9%87%8F
+[task3#10]:https://github.com/wiedersehne/8coders/wiki/Task3%23%E5%90%84%E7%A7%8D%E9%A1%B5%E9%9D%A2%E7%89%B9%E6%AE%8A%E6%95%88%E6%9E%9C%E5%8F%8A%E5%85%B6%E6%95%B0%E9%87%8F
