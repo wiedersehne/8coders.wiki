@@ -12,6 +12,8 @@ Welcome to the 8coders wiki!
 
 -  [Web应用维护要求][task3#5]
 
+-  [Web空间租赁要求](https://github.com/wiedersehne/8coders/wiki/Web%E5%BA%94%E7%94%A8%E7%A9%BA%E9%97%B4%E7%A7%9F%E8%B5%81%E8%A6%81%E6%B1%82)
+
 -  [各种页面特殊效果及其数量][task3#10]
 
 
