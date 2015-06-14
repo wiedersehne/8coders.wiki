@@ -1,4 +1,22 @@
-###1. 活动图
-![活动图](http://b.picphotos.baidu.com/album/s%3D550%3Bq%3D90%3Bc%3Dxiangce%2C100%2C100/sign=8912b819b93eb13540c7b7be9625d9ee/18d8bc3eb13533fa8b9307dfadd3fd1f41345b1d.jpg?referer=db03af351ed5ad6ef3ee50daa5f3&x=.jpg)
-###2.游客注册序列图 
-![注册序列图](http://h.picphotos.baidu.com/album/s%3D550%3Bq%3D90%3Bc%3Dxiangce%2C100%2C100/sign=cba7cd40850a19d8cf03840003c1f3b6/6d81800a19d8bc3eb62d923b878ba61ea8d3451d.jpg?referer=a3dadcdfd71b0ef435ffac6ea3f3&x=.jpg)
+#功能需求建模#
+1. 活动图  
+![活动图](http://image17-c.poco.cn/mypoco/myphoto/20150614/13/17833771220150614135923081.png?579x447_13)
+2. 序列图  
+![序列图](http://image17-c.poco.cn/mypoco/myphoto/20150614/14/17833771220150614141006026.png?554x232_13)
+3. 用例图  
+
+#超文本建模#
+1. 导航类图
+2. 超文本访问模型  
+
+#展示建模#
+1. 静态展示模型
+2. 动态交互模型 
+ 
+#适应性建模#
+适应性模型 
+
+#内容建模#
+1. 状态图
+2. 交互图
+3. 类图
