@@ -1,9 +1,8 @@
 #功能需求建模#
 1. 活动图  
 ![活动图](http://image17-c.poco.cn/mypoco/myphoto/20150614/13/17833771220150614135923081.png?579x447_13)
-2. 序列图  
-![序列图](http://image17-c.poco.cn/mypoco/myphoto/20150614/14/17833771220150614141006026.png?554x232_13)
-3. 用例图  
+2. 用例图  
+![](https://github.com/wiedersehne/8coders/blob/master/Images/用例图.png)
 
 #超文本建模#
 1. 导航类图
@@ -12,6 +11,14 @@
 #展示建模#
 1. 静态展示模型
 2. 动态交互模型 
+
+(1) 用户登录与退出用例序列图
+
+![](https://github.com/wiedersehne/8coders/blob/master/Images/用户登录退出用例时序图.png)
+
+(2) 游客注册用例序列图
+
+![序列图](http://image17-c.poco.cn/mypoco/myphoto/20150614/14/17833771220150614141006026.png?554x232_13)
  
 #适应性建模#
 适应性模型 
