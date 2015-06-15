@@ -11,9 +11,9 @@
  (2)后台状态图
  ![](https://github.com/wiedersehne/8coders/blob/master/Images/后台状态图.png)
 
-#超文本建模#### 
+#超文本建模#
 1. 导航类图
-![](file:///C:/Users/auralman/Desktop/%E5%AF%BC%E8%88%AA%E5%BB%BA%E6%A8%A1.PNG)
+![导航类图](http://image17-c.poco.cn/mypoco/myphoto/20150615/22/17833771220150615224838024.png?551x374_130)
 2. 超文本访问模型  
 
 #展示建模#
