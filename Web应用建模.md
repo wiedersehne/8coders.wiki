@@ -13,6 +13,7 @@
 
 #超文本建模#### 
 1. 导航类图
+![](file:///C:/Users/auralman/Desktop/%E5%AF%BC%E8%88%AA%E5%BB%BA%E6%A8%A1.PNG)
 2. 超文本访问模型  
 
 #展示建模#
