@@ -3,7 +3,11 @@
 ![活动图](http://image17-c.poco.cn/mypoco/myphoto/20150614/13/17833771220150614135923081.png?579x447_13)
 2. 用例图  
 ![](https://github.com/wiedersehne/8coders/blob/master/Images/用例图.png)
-
+3.状态图
+ (1)前台状态图
+ ![](https://github.com/wiedersehne/8coders/blob/master/Images/前台状态图.png)
+ (2)后台状态图
+ ![](https://github.com/wiedersehne/8coders/blob/master/Images/后台状态图.png)
 #超文本建模#
 1. 导航类图
 2. 超文本访问模型  
