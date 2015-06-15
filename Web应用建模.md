@@ -20,7 +20,7 @@
 1. 静态展示模型
 ![静态展示图](http://xiangce.baidu.com/picture/detail/915cac67d04f12c2403c6a78c2774e5b9fd36730?from=dialog#)
 2. 动态交互模型 
-![动态展示图](http://c.picphotos.baidu.com/album/s%3D1600%3Bq%3D90/sign=db4c6bf5596034a82de2bc87fb237225/e824b899a9014c082c6fca510f7b02087af4f4ea.jpg)
+![动态展示建模](http://c.picphotos.baidu.com/album/s%3D550%3Bq%3D90%3Bc%3Dxiangce%2C100%2C100/sign=5d593ee0bd99a9013f355b332dae7b46/e824b899a9014c082c6fca510f7b02087af4f4ea.jpg?referer=39a2dd82f71fbe094549f72434a8&x=.jpg)
 (1) 用户登录与退出用例序列图
 
 ![](https://github.com/wiedersehne/8coders/blob/master/Images/用户登录退出用例时序图.png)
